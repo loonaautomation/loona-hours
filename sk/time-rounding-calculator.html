@@ -99,7 +99,7 @@ footer a{color:var(--gold2);text-decoration:none}
       "@type": "ListItem",
       "position": 1,
       "name": "Loona Automation",
-      "item": "https://loonaautomation.github.io/"
+      "item": "https://loonaautomation.com/"
     },
     {
       "@type": "ListItem",
@@ -170,7 +170,7 @@ Zaokrúhlený platený čas = (zaokrúhlený odchod &minus; zaokrúhlený prích
 <script>
 (function(){var b=document.getElementById('loonaEmbedBtn'),t=document.getElementById('loonaEmbedCode');if(!b||!t)return;b.addEventListener('click',function(){var done=function(){b.textContent='Skopírované!';setTimeout(function(){b.textContent='Kopírovať kód na vloženie';},2000);};var fallback=function(){t.removeAttribute('readonly');t.select();try{document.execCommand('copy');}catch(e){}t.setAttribute('readonly','');done();};if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(t.value).then(done,fallback);}else{fallback();}});})();
 </script>
-<footer>© 2026 Loona Automation — Loona Hours: bezplatné kalkulačky výkazov, hodín a nadčasov pre pracovníkov v USA.<br><a href="about.html">O nás</a> · <a href="privacy.html">Zásady ochrany osobných údajov</a> · <a href="terms.html">Podmienky</a> · <a href="contact.html">Kontakt</a> · <a href="mailto:loonaautomation@gmail.com">loonaautomation@gmail.com</a><br>Všetky výpočty bežia na vašom zariadení — nič sa nenahráva ani neukladá na server.</footer>
+<footer>© 2026 Loona Automation — Loona Hours: bezplatné kalkulačky výkazov, hodín a nadčasov pre pracovníkov v USA.<br><a href="about.html">O nás</a> · <a href="privacy.html">Zásady ochrany osobných údajov</a> · <a href="terms.html">Podmienky</a> · <a href="contact.html">Kontakt</a> · <a href="mailto:loonaautomation@gmail.com">loonaautomation@gmail.com</a><br>Všetky výpočty bežia na vašom zariadení — nič sa nenahráva ani neukladá na server.<div class="loona-more-tools" style="text-align:center;padding:14px 16px 4px;font-size:.93rem;line-height:2;color:#cfe0d6">More Loona tools: <a href="https://loonaautomation.com/sk/" style="color:#cfe0d6;text-decoration:underline">Loona Automation — more free tools</a> · <a href="https://calculators.loonaautomation.com/sk/" style="color:#cfe0d6;text-decoration:underline">Loona Calculators</a> · <a href="https://salary.loonaautomation.com/sk/" style="color:#cfe0d6;text-decoration:underline">Loona Salary Calculators</a> · <a href="https://study.loonaautomation.com/sk/" style="color:#cfe0d6;text-decoration:underline">Loona Study Tools</a></div></footer>
 <script>
 /* ==== LH CORE ==== */
 /* Loona Hours shared calculation engine. Pure functions, no DOM access.
